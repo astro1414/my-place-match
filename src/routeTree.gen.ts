@@ -14,6 +14,7 @@ import { Route as ContributeRouteImport } from './routes/contribute'
 import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as PreferencesRouteImport } from './routes/preferences'
+import { Route as ProfileRouteImport } from './routes/profile'
 import { Route as SavedRouteImport } from './routes/saved'
 import { Route as PlaceIdRouteImport } from './routes/place.$id'
 
@@ -42,6 +43,11 @@ const PreferencesRoute = PreferencesRouteImport.update({
   path: '/preferences',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProfileRoute = ProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SavedRoute = SavedRouteImport.update({
   id: '/saved',
   path: '/saved',
@@ -59,6 +65,7 @@ export interface FileRoutesByFullPath {
   '/explore': typeof ExploreRoute
   '/map': typeof MapRoute
   '/preferences': typeof PreferencesRoute
+  '/profile': typeof ProfileRoute
   '/saved': typeof SavedRoute
   '/place/$id': typeof PlaceIdRoute
 }
@@ -68,6 +75,7 @@ export interface FileRoutesByTo {
   '/explore': typeof ExploreRoute
   '/map': typeof MapRoute
   '/preferences': typeof PreferencesRoute
+  '/profile': typeof ProfileRoute
   '/saved': typeof SavedRoute
   '/place/$id': typeof PlaceIdRoute
 }
@@ -78,6 +86,7 @@ export interface FileRoutesById {
   '/explore': typeof ExploreRoute
   '/map': typeof MapRoute
   '/preferences': typeof PreferencesRoute
+  '/profile': typeof ProfileRoute
   '/saved': typeof SavedRoute
   '/place/$id': typeof PlaceIdRoute
 }
@@ -89,6 +98,7 @@ export interface FileRouteTypes {
     | '/explore'
     | '/map'
     | '/preferences'
+    | '/profile'
     | '/saved'
     | '/place/$id'
   fileRoutesByTo: FileRoutesByTo
@@ -98,6 +108,7 @@ export interface FileRouteTypes {
     | '/explore'
     | '/map'
     | '/preferences'
+    | '/profile'
     | '/saved'
     | '/place/$id'
   id:
@@ -107,6 +118,7 @@ export interface FileRouteTypes {
     | '/explore'
     | '/map'
     | '/preferences'
+    | '/profile'
     | '/saved'
     | '/place/$id'
   fileRoutesById: FileRoutesById
@@ -117,6 +129,7 @@ export interface RootRouteChildren {
   ExploreRoute: typeof ExploreRoute
   MapRoute: typeof MapRoute
   PreferencesRoute: typeof PreferencesRoute
+  ProfileRoute: typeof ProfileRoute
   SavedRoute: typeof SavedRoute
   PlaceIdRoute: typeof PlaceIdRoute
 }
@@ -158,6 +171,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PreferencesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/profile': {
+      id: '/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof ProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/saved': {
       id: '/saved'
       path: '/saved'
@@ -181,6 +201,7 @@ const rootRouteChildren: RootRouteChildren = {
   ExploreRoute: ExploreRoute,
   MapRoute: MapRoute,
   PreferencesRoute: PreferencesRoute,
+  ProfileRoute: ProfileRoute,
   SavedRoute: SavedRoute,
   PlaceIdRoute: PlaceIdRoute,
 }
