@@ -90,7 +90,18 @@ const GROUPS = [
   },
 ] as const;
 
-type FormState = Record<string, string>;
+type FormState = {
+  placeId: string;
+  date: string;
+  time: string;
+  noise: string;
+  lighting: string;
+  crowd: string;
+  seating: string;
+  entrance: string;
+  restroom: string;
+  comment: string;
+};
 
 export function ObservationForm({ placeId }: { placeId?: string }) {
   const { add } = useObservations();
@@ -109,7 +120,7 @@ export function ObservationForm({ placeId }: { placeId?: string }) {
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
 
-  const set = (key: string, value: string) => setForm((f) => ({ ...f, [key]: value }));
+  const set = (key: keyof FormState, value: string) => setForm((f) => ({ ...f, [key]: value }));
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -124,9 +135,9 @@ export function ObservationForm({ placeId }: { placeId?: string }) {
     }
     setErrors({});
     add({
-      placeId: form.placeId as string,
+      placeId: form.placeId,
       author: profile.name || "Anonymous",
-      date: form.date as string,
+      date: form.date,
       time: form.time as TimeOfDay,
       noise: form.noise as Observation["noise"],
       lighting: form.lighting as Observation["lighting"],
