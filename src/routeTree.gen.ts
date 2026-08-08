@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ContributeRouteImport } from './routes/contribute'
 import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as PreferencesRouteImport } from './routes/preferences'
@@ -18,6 +19,11 @@ import { Route as PlaceIdRouteImport } from './routes/place.$id'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContributeRoute = ContributeRouteImport.update({
+  id: '/contribute',
+  path: '/contribute',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ExploreRoute = ExploreRouteImport.update({
@@ -43,6 +49,7 @@ const PlaceIdRoute = PlaceIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/contribute': typeof ContributeRoute
   '/explore': typeof ExploreRoute
   '/map': typeof MapRoute
   '/preferences': typeof PreferencesRoute
@@ -50,6 +57,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/contribute': typeof ContributeRoute
   '/explore': typeof ExploreRoute
   '/map': typeof MapRoute
   '/preferences': typeof PreferencesRoute
@@ -58,6 +66,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/contribute': typeof ContributeRoute
   '/explore': typeof ExploreRoute
   '/map': typeof MapRoute
   '/preferences': typeof PreferencesRoute
@@ -65,14 +74,23 @@ export interface FileRoutesById {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/explore' | '/map' | '/preferences' | '/place/$id'
+  fullPaths:
+    '/' | '/contribute' | '/explore' | '/map' | '/preferences' | '/place/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/explore' | '/map' | '/preferences' | '/place/$id'
-  id: '__root__' | '/' | '/explore' | '/map' | '/preferences' | '/place/$id'
+  to: '/' | '/contribute' | '/explore' | '/map' | '/preferences' | '/place/$id'
+  id:
+    | '__root__'
+    | '/'
+    | '/contribute'
+    | '/explore'
+    | '/map'
+    | '/preferences'
+    | '/place/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ContributeRoute: typeof ContributeRoute
   ExploreRoute: typeof ExploreRoute
   MapRoute: typeof MapRoute
   PreferencesRoute: typeof PreferencesRoute
@@ -86,6 +104,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contribute': {
+      id: '/contribute'
+      path: '/contribute'
+      fullPath: '/contribute'
+      preLoaderRoute: typeof ContributeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/explore': {
@@ -121,6 +146,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ContributeRoute: ContributeRoute,
   ExploreRoute: ExploreRoute,
   MapRoute: MapRoute,
   PreferencesRoute: PreferencesRoute,
