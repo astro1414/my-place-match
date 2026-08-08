@@ -2,43 +2,73 @@
 
 ### Find spaces that fit you.
 
+🌐 **[Visit Haven →](https://my-place-match.lovable.app/)**
+
 Haven is an accessibility and sensory-friendly place discovery platform that helps people find public spaces based on their individual needs and preferences.
 
-Unlike traditional maps and review platforms that focus mainly on ratings and popularity, Haven provides information about **noise, lighting, crowding, seating, entrances, restrooms, navigation, and more**.
+Traditional maps and review platforms mainly focus on ratings, popularity, and general reviews. Haven goes further by helping users understand factors such as **noise, lighting, crowding, seating, entrance accessibility, restrooms, and navigation**.
 
-> Accessibility isn't one-size-fits-all. Haven helps you find places that work for **you**.
+> **Accessibility isn't one-size-fits-all. Haven helps you find spaces that work for you.**
 
 ---
 
 ## ✨ Features
 
-* 🔊 **Accessibility Profiles** — View noise, lighting, crowding, seating, entrance, restroom, and navigation information.
-* 🎯 **Personalized Matching** — Get a match score based on your own preferences rather than a universal accessibility rating.
-* 🗺️ **Place Discovery** — Search and filter cafés, libraries, restaurants, parks, study spaces, and other public places.
-* 👥 **Community Observations** — Share real-world experiences and help improve information for others.
-* 🕐 **Time-Based Conditions** — See how noise and crowd levels can change throughout the day.
-* 🤖 **AI Assistant** — Describe what you're looking for naturally and Haven translates it into personalized recommendations.
-* 📊 **Confidence Indicators** — Understand how recent and reliable the available community information is.
+### 🎯 Personalized Matching
+
+Tell Haven what you need and receive place recommendations based on your preferences instead of a universal accessibility score.
+
+### 🔊 Accessibility Profiles
+
+Each place provides information about:
+
+* Noise
+* Lighting
+* Crowding
+* Seating
+* Entrance accessibility
+* Restroom accessibility
+* Navigation
+
+### 🕐 Time-Based Conditions
+
+Environmental conditions can change throughout the day. Haven helps users understand **when** a place may be most suitable, rather than providing only a single snapshot.
+
+### 👥 Community Observations
+
+Users can share what they experienced at a location, helping others make more informed decisions.
+
+### 🤖 AI-Powered Discovery
+
+Users can describe what they're looking for naturally, such as:
+
+> "I want somewhere quiet to study for three hours."
+
+Haven translates these needs into preferences and uses them to suggest suitable places.
+
+### 🗺️ Place Discovery
+
+Discover cafés, libraries, restaurants, parks, museums, study spaces, and other public places.
 
 ---
 
-## 💡 How It Works
+## 💡 How Haven Works
 
-**1. Tell Haven what matters to you**
+**1. Describe what you need**
 
-Choose preferences such as quiet environments, low crowding, accessible entrances, or good seating.
+Choose your preferences or describe them naturally.
 
-**2. Discover places**
+**2. Discover matching places**
 
-Browse locations and see how well they match your preferences.
+Haven finds locations that best fit your requirements.
 
-**3. Understand the place**
+**3. Understand the environment**
 
-View its accessibility profile, community observations, and conditions throughout the day.
+View accessibility information, community observations, and changing conditions.
 
 **4. Share your experience**
 
-After visiting, contribute an observation to help the next person.
+After visiting a place, contribute an observation to help future visitors.
 
 ---
 
@@ -46,42 +76,9 @@ After visiting, contribute an observation to help the next person.
 
 Haven doesn't simply label a location as **"accessible"** or **"inaccessible."**
 
-Instead, it recognizes that accessibility is personal and context-dependent.
+Accessibility is personal.
 
-A place that works perfectly for one person may not work for another. Haven provides transparent information so users can make their own decisions.
-
----
-
-## 🛠️ Tech Stack
-
-* **Frontend:** React
-* **Backend & Database:** Supabase / PostgreSQL
-* **AI:** LLM API
-* **Maps:** Map provider / OpenStreetMap-based tooling
-* **Development:** Lovable
-
----
-
-## 🚀 MVP
-
-The current MVP focuses on:
-
-* Place discovery
-* Accessibility profiles
-* Personalized preferences
-* Accessibility filters
-* Personalized matching
-* Community observations
-* Place details
-* Map integration
-* AI recommendations
-* Responsive accessible UI
-
----
-
-## 🌍 Impact
-
-Haven aims to make public spaces more predictable and easier to navigate for people with different accessibility and sensory preferences.
+A place that works well for one person may not work well for another because of differences in sensory preferences, mobility requirements, crowd tolerance, or environmental needs.
 
 Instead of asking:
 
@@ -93,11 +90,55 @@ Haven asks:
 
 ---
 
+## 🛠️ Tech Stack
+
+* **Frontend:** React
+* **Backend & Database:** Supabase / PostgreSQL
+* **AI:** LLM API
+* **Maps:** Map-based location services
+* **Development:** Lovable
+
+---
+
+## 🚀 MVP
+
+The Haven MVP focuses on:
+
+* Place discovery
+* Accessibility profiles
+* Personalized preferences
+* Accessibility filters
+* Personalized matching
+* Community observations
+* Place detail pages
+* Map integration
+* AI-powered recommendations
+* Responsive and accessible UI
+
+---
+
+## 🌍 Social Impact
+
+Haven aims to make public spaces more predictable and easier to navigate for people with different accessibility and sensory preferences.
+
+By combining **community knowledge, personalized recommendations, and accessibility-focused information**, Haven helps people make decisions before they arrive.
+
+---
+
 ## 🏆 Hackathon
 
 Built for **GatewayHacks — Accessibility & Health Track**.
 
-Haven combines accessibility-focused UX, community-generated data, personalized recommendations, maps, and AI to address a real-world accessibility problem.
+Haven combines:
+
+* ♿ Accessibility-focused design
+* 🤖 Natural-language AI
+* 👥 Community-generated observations
+* 🎯 Personalized recommendations
+* 🗺️ Location discovery
+* 📊 Environmental information
+
+The project approaches accessibility as **personal and context-dependent**, rather than treating it as a simple yes/no property.
 
 ---
 
@@ -114,22 +155,28 @@ npm run dev
 
 ## 🔮 Future Scope
 
-* Real-time place data
+* Real-time location data
 * Advanced map filtering
 * Multi-language support
 * Notifications
 * Accessibility trend analytics
-* Gamification
-* More community verification features
+* More community verification
+* Expanded accessibility categories
 
 ---
 
 ## 📌 Disclaimer
 
-Haven is an information and discovery platform. It does **not** provide medical advice or professional accessibility certification. Community observations may change or become outdated.
+Haven is an information and discovery platform. It does **not** provide medical advice or professional accessibility certification.
+
+Community observations represent individual experiences and may become outdated as conditions change.
 
 ---
 
-### HAVEN
+## 🌐 Live Demo
+
+**[Visit Haven →](https://my-place-match.lovable.app/)**
+
+### Haven
 
 **Find spaces that fit you.**
