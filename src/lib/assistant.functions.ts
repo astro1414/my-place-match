@@ -12,8 +12,8 @@ export type AssistantReply = {
     name: string;
     match: number;
     why: string[];
-    caution?: string;
-    bestTime?: string;
+    caution?: string | undefined;
+    bestTime?: string | undefined;
   }[];
   error?: string;
 };
