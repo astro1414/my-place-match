@@ -78,9 +78,9 @@ function Explore() {
         ![p.name, p.category, p.area, p.city, p.description].join(" ").toLowerCase().includes(needle)
       ) {
         // allow loose word matching, e.g. "quiet cafés near Bangalore"
-        const words = needle.split(/\s+/).filter((w) => w.length > 3);
+        const words = needle.split(/\s+/).filter((w: string) => w.length > 3);
         const hay = [p.name, p.category, p.area, p.city, p.description].join(" ").toLowerCase();
-        if (!words.some((w) => hay.includes(w))) return false;
+        if (!words.some((w: string) => hay.includes(w))) return false;
       }
       if (categories.length && !categories.includes(p.category)) return false;
       return active.every((id) => allFilters.find((f) => f.id === id)?.test(p) ?? true);
