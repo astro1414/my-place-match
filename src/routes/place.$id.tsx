@@ -134,10 +134,10 @@ function PlaceDetail() {
               className={cn(
                 "flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border p-4",
                 r.tone === "good"
-                  ? "border-success/40 bg-success-soft"
+                  ? "border-good-foreground/20 bg-good text-good-foreground"
                   : r.tone === "ok"
-                    ? "border-caution/40 bg-caution-soft"
-                    : "border-alert/40 bg-alert-soft",
+                    ? "border-caution-foreground/20 bg-caution text-caution-foreground"
+                    : "border-alert-foreground/20 bg-alert text-alert-foreground",
               )}
             >
               <span aria-hidden="true" className="text-xl">
