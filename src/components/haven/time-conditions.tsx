@@ -32,7 +32,7 @@ export function TimeConditions({ place }: { place: Place }) {
           <ul className="mt-2 space-y-1.5">
             {TIME_ORDER.map((slot) => {
               const value = place.byTime[slot][row.key];
-              const scale = SCALE[row.key];
+              const scale = SCALE[row.key] ?? [];
               const pct = ((scale.indexOf(value) + 1) / scale.length) * 100;
               const tone = toneForLevel(row.key, value);
               return (
